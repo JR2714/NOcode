@@ -1,0 +1,4 @@
+# 原始实验数据按字节归档，不随操作系统转换换行符。
+/archive/data/unconstrained/** -text whitespace=cr-at-eol
+/archive/data/constrained/** -text whitespace=cr-at-eol
+/archive/data/*.sha256 text eol=lf
